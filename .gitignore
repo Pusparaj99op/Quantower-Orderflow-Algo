@@ -1,0 +1,98 @@
+# Visual Studio and .NET
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.slnx.user
+
+# Build results
+[Bb]in/
+[Oo]bj/
+out/
+artifacts/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.assets.json
+.nuget/
+
+# Dotnet / ASP.NET
+*.dll
+*.exe
+*.app
+*.pdb
+*.mdb
+*.ilk
+*.meta
+*.obj
+
+# Publish output
+publish/
+wwwroot/dist/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+coverage*.xml
+*.coverlet.*
+
+# Logs
+*.log
+logs/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprefs
+*.DotSettings.user
+
+# Resharper
+_ReSharper*/
+*.DotSettings
+
+# Rider caches
+.idea/
+*.sln.iml
+
+# JetBrains
+*.pyc
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Packages
+node_modules/
+
+# Sensitive / local config
+secrets.json
+appsettings.*.local.json
+
+# Ignore generated code
+Generated\*/
+*.g.cs
+*.generated.cs
+
+# Coverage / profiling
+*.coverage
+*.nprof
+
+# End of file
